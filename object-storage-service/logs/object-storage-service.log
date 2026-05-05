@@ -1,0 +1,67 @@
+2026-04-29 18:26:04 | INFO     | test | Logger working
+2026-04-30 10:30:06 | DEBUG    | app.dependencies.auth | Verifying token via Identity Service
+2026-04-30 10:30:06 | DEBUG    | app.services.identity_client | Calling Identity Service to verify token
+2026-04-30 10:30:06 | DEBUG    | app.services.identity_client | Token verified successfully by Identity Service
+2026-04-30 10:30:06 | DEBUG    | app.dependencies.auth | User authenticated: 69e9f591ee35c82245c03d7c
+2026-04-30 10:30:06 | INFO     | app.routes.files | User 69e9f591ee35c82245c03d7c uploading file: Reb Form.jpg
+2026-04-30 10:30:06 | DEBUG    | app.services.file_service | Uploading object to MinIO: 69e9f591ee35c82245c03d7c/Reb Form.jpg
+2026-04-30 10:30:29 | INFO     | app.services.file_service | File uploaded successfully: 69e9f591ee35c82245c03d7c/Reb Form.jpg
+2026-04-30 10:32:43 | DEBUG    | app.dependencies.auth | Verifying token via Identity Service
+2026-04-30 10:32:43 | DEBUG    | app.services.identity_client | Calling Identity Service to verify token
+2026-04-30 10:32:44 | DEBUG    | app.services.identity_client | Token verified successfully by Identity Service
+2026-04-30 10:32:44 | DEBUG    | app.dependencies.auth | User authenticated: 69e9f591ee35c82245c03d7c
+2026-04-30 10:32:44 | INFO     | app.routes.files | User 69e9f591ee35c82245c03d7c requested file list
+2026-04-30 10:32:44 | DEBUG    | app.services.file_service | Listing objects from MinIO with prefix: '69e9f591ee35c82245c03d7c/'
+2026-04-30 10:33:06 | DEBUG    | app.dependencies.auth | Verifying token via Identity Service
+2026-04-30 10:33:06 | DEBUG    | app.services.identity_client | Calling Identity Service to verify token
+2026-04-30 10:33:07 | DEBUG    | app.services.identity_client | Token verified successfully by Identity Service
+2026-04-30 10:33:07 | DEBUG    | app.dependencies.auth | User authenticated: 69e9f591ee35c82245c03d7c
+2026-04-30 10:33:07 | INFO     | app.routes.files | User 69e9f591ee35c82245c03d7c downloading file: Reb Form.jpg
+2026-04-30 10:33:07 | DEBUG    | app.services.file_service | Fetching object from MinIO: 69e9f591ee35c82245c03d7c/Reb Form.jpg
+2026-04-30 10:33:07 | INFO     | app.services.file_service | File retrieved successfully: 69e9f591ee35c82245c03d7c/Reb Form.jpg
+2026-04-30 10:33:59 | DEBUG    | app.dependencies.auth | Verifying token via Identity Service
+2026-04-30 10:33:59 | DEBUG    | app.services.identity_client | Calling Identity Service to verify token
+2026-04-30 10:33:59 | DEBUG    | app.services.identity_client | Token verified successfully by Identity Service
+2026-04-30 10:33:59 | DEBUG    | app.dependencies.auth | User authenticated: 69e9f591ee35c82245c03d7c
+2026-04-30 10:33:59 | INFO     | app.routes.files | User 69e9f591ee35c82245c03d7c deleting file: Reb Form.jpg
+2026-04-30 10:33:59 | DEBUG    | app.services.file_service | Deleting object from MinIO: 69e9f591ee35c82245c03d7c/Reb Form.jpg
+2026-04-30 10:33:59 | INFO     | app.services.file_service | File deleted successfully: 69e9f591ee35c82245c03d7c/Reb Form.jpg
+2026-04-30 10:34:15 | DEBUG    | app.dependencies.auth | Verifying token via Identity Service
+2026-04-30 10:34:15 | DEBUG    | app.services.identity_client | Calling Identity Service to verify token
+2026-04-30 10:34:15 | DEBUG    | app.services.identity_client | Token verified successfully by Identity Service
+2026-04-30 10:34:15 | DEBUG    | app.dependencies.auth | User authenticated: 69e9f591ee35c82245c03d7c
+2026-04-30 10:34:15 | INFO     | app.routes.files | User 69e9f591ee35c82245c03d7c requested file list
+2026-04-30 10:34:15 | DEBUG    | app.services.file_service | Listing objects from MinIO with prefix: '69e9f591ee35c82245c03d7c/'
+2026-04-30 11:20:19 | DEBUG    | app.dependencies.auth | Verifying token via Identity Service
+2026-04-30 11:20:19 | DEBUG    | app.services.identity_client | Calling Identity Service to verify token
+2026-04-30 11:20:20 | DEBUG    | app.services.identity_client | Token verified successfully by Identity Service
+2026-04-30 11:20:20 | DEBUG    | app.dependencies.auth | User authenticated: 69e9f591ee35c82245c03d7c
+2026-04-30 11:20:20 | INFO     | app.routes.files | User 69e9f591ee35c82245c03d7c uploading file: Reb Form.jpg
+2026-04-30 11:20:20 | DEBUG    | app.services.file_service | Uploading object to MinIO: 69e9f591ee35c82245c03d7c/Reb Form.jpg
+2026-04-30 11:20:20 | INFO     | app.services.file_service | File uploaded successfully: 69e9f591ee35c82245c03d7c/Reb Form.jpg
+2026-04-30 11:22:42 | DEBUG    | app.dependencies.auth | Verifying token via Identity Service
+2026-04-30 11:22:42 | DEBUG    | app.services.identity_client | Calling Identity Service to verify token
+2026-04-30 11:22:43 | DEBUG    | app.services.identity_client | Token verified successfully by Identity Service
+2026-04-30 11:22:43 | DEBUG    | app.dependencies.auth | User authenticated: 69e9f591ee35c82245c03d7c
+2026-04-30 11:22:43 | INFO     | app.routes.files | User 69e9f591ee35c82245c03d7c requested file list
+2026-04-30 11:22:43 | DEBUG    | app.services.file_service | Listing objects from MinIO with prefix: '69e9f591ee35c82245c03d7c/'
+2026-04-30 11:22:53 | DEBUG    | app.dependencies.auth | Verifying token via Identity Service
+2026-04-30 11:22:53 | DEBUG    | app.services.identity_client | Calling Identity Service to verify token
+2026-04-30 11:22:54 | DEBUG    | app.services.identity_client | Token verified successfully by Identity Service
+2026-04-30 11:22:54 | DEBUG    | app.dependencies.auth | User authenticated: 69e9f591ee35c82245c03d7c
+2026-04-30 11:22:54 | INFO     | app.routes.files | User 69e9f591ee35c82245c03d7c downloading file: Reb Form.jpg
+2026-04-30 11:22:54 | DEBUG    | app.services.file_service | Fetching object from MinIO: 69e9f591ee35c82245c03d7c/Reb Form.jpg
+2026-04-30 11:22:54 | INFO     | app.services.file_service | File retrieved successfully: 69e9f591ee35c82245c03d7c/Reb Form.jpg
+2026-04-30 11:23:15 | DEBUG    | app.dependencies.auth | Verifying token via Identity Service
+2026-04-30 11:23:15 | DEBUG    | app.services.identity_client | Calling Identity Service to verify token
+2026-04-30 11:23:16 | DEBUG    | app.services.identity_client | Token verified successfully by Identity Service
+2026-04-30 11:23:16 | DEBUG    | app.dependencies.auth | User authenticated: 69e9f591ee35c82245c03d7c
+2026-04-30 11:23:16 | INFO     | app.routes.files | User 69e9f591ee35c82245c03d7c deleting file: Reb Form.jpg
+2026-04-30 11:23:16 | DEBUG    | app.services.file_service | Deleting object from MinIO: 69e9f591ee35c82245c03d7c/Reb Form.jpg
+2026-04-30 11:23:16 | INFO     | app.services.file_service | File deleted successfully: 69e9f591ee35c82245c03d7c/Reb Form.jpg
+2026-04-30 11:23:22 | DEBUG    | app.dependencies.auth | Verifying token via Identity Service
+2026-04-30 11:23:22 | DEBUG    | app.services.identity_client | Calling Identity Service to verify token
+2026-04-30 11:23:23 | DEBUG    | app.services.identity_client | Token verified successfully by Identity Service
+2026-04-30 11:23:23 | DEBUG    | app.dependencies.auth | User authenticated: 69e9f591ee35c82245c03d7c
+2026-04-30 11:23:23 | INFO     | app.routes.files | User 69e9f591ee35c82245c03d7c requested file list
+2026-04-30 11:23:23 | DEBUG    | app.services.file_service | Listing objects from MinIO with prefix: '69e9f591ee35c82245c03d7c/'
