@@ -1,6 +1,6 @@
 from setuptools import setup, find_packages
 setup(
-    name="mycli",
+    name="vaultix",
     version="1.0.0",
     packages=find_packages(),
     install_requires=[
@@ -10,7 +10,7 @@ setup(
     ],
     entry_points={
         "console_scripts": [
-            "mycli=cli.main:cli",
+            "vaultix=cli.main:cli",
         ],
     },
 )
